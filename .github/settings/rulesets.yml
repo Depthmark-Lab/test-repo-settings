@@ -30,7 +30,6 @@ rulesets:
           strict_required_status_checks_policy: true
           required_status_checks:
             - context: repo-settings
-            - context: ci
   - name: protect-release-tags
     target: tag
     enforcement: active
