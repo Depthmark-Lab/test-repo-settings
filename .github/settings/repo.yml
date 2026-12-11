@@ -3,8 +3,8 @@ _version: 1
 repository:
   description: "Test repo for validating repo-settings configuration"
   homepage: "https://repository-settings.adelisle.com"
-  private: true
-  visibility: private
+  private: false
+  visibility: public
   has_issues: false
   has_projects: false
   has_wiki: true
