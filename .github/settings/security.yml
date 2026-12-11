@@ -1,8 +1,0 @@
-# yaml-language-server: $schema=https://repository-settings.adelisle.com/api/schema/security.json
-_version: 1
-security:
-  vulnerability_alerts: true
-  automated_security_fixes: true
-  secret_scanning: true
-  secret_scanning_push_protection: true
-  private_vulnerability_reporting: true
