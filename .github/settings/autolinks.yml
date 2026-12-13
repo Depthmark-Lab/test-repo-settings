@@ -7,3 +7,6 @@ autolinks:
   - key_prefix: "INC-"
     url_template: "https://adelisle.pagerduty.com/incidents/INC-<num>"
     is_alphanumeric: true
+  - key_prefix: "DOC-"
+    url_template: "https://repository-settings.adelisle.com/docs/<num>"
+    is_alphanumeric: false
