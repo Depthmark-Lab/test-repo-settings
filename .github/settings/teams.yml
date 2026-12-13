@@ -9,3 +9,5 @@ teams:
     permission: triage
   - slug: readers
     permission: pull
+  - slug: readers
+    permission: triage
