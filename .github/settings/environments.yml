@@ -5,7 +5,7 @@ environments:
     wait_timer: 5
     prevent_self_review: true
     reviewers:
-      - type: Team
+      - type: Group
         id: platform
     deployment_branch_policy:
       protected_branches: false

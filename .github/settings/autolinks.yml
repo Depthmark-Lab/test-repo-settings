@@ -2,7 +2,7 @@
 _version: 1
 autolinks:
   - key_prefix: "JIRA-"
-    url_template: "https://adelisle.atlassian.net/browse/JIRA-<num>"
+    url_template: "https://adelisle.atlassian.net/browse/JIRA-"
     is_alphanumeric: false
   - key_prefix: "INC-"
     url_template: "https://adelisle.pagerduty.com/incidents/INC-<num>"
