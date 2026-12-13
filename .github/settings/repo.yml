@@ -7,7 +7,7 @@ repository:
   visibility: public
   has_issues: false
   has_projects: false
-  has_wiki: yes
+  has_wiki: true
   has_discussions: false
   is_template: false
   allow_squash_merge: true
