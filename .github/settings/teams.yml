@@ -9,3 +9,7 @@ teams:
     permission: triage
   - slug: readers
     permission: pull
+  - slug: platform
+    permission: pull
+  - slug: reviewers
+    permission: "@octocat"

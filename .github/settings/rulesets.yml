@@ -10,8 +10,7 @@ rulesets:
           - "~DEFAULT_BRANCH"
         exclude: []
     bypass_actors:
-      - actor_type: RepositoryRole
-        actor_id: 5
+      - actor_id: 5
         bypass_mode: pull_request
     rules:
       - type: deletion
