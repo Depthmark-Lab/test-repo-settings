@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://repository-settings.adelisle.com/api/schema/repo.json
 _version: 1
 repository:
-  description: "Test repo for validating repo-settings configuration"
+  description: "Test repo for validating repo-settings configuration, checked by rules on Go types"
   homepage: "https://repository-settings.adelisle.com"
   private: false
   visibility: public
